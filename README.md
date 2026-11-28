@@ -25,7 +25,9 @@ This is the first project with the team's new lineup, and also an experiment wit
 
 ## Demo
 
-[Video demo](https://www.youtube.com/watch?v=-G4i_CI-kco)
+<a href="https://www.youtube.com/watch?v=-G4i_CI-kco">
+  <img src="img/watch-demo.svg" width="220" alt="Watch demo">
+</a>
 
 ## Screenshots
 

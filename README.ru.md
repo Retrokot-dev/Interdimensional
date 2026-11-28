@@ -25,7 +25,9 @@
 
 ## Демо
 
-[Видео-демонстрация](https://www.youtube.com/watch?v=-G4i_CI-kco)
+<a href="https://www.youtube.com/watch?v=-G4i_CI-kco">
+  <img src="img/watch-demo.svg" width="220" alt="Watch demo">
+</a>
 
 ## Скриншоты
 
